@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files (never commit secrets)
+.env
+**/.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Databases
+*.db
+*.sqlite3
+flagpilot.db
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
